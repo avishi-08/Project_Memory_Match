@@ -19,3 +19,5 @@ The Memory Match Game is a console-based application developed using the C progr
 ### Compile & Run
 1. Clone the repository:
    ```bash
+   git clone [https://github.com/your-username/Project_Memory_Match.git](https://github.com/your-username/Project_Memory_Match.git)
+   cd Project_Memory_Match
